@@ -1,8 +1,8 @@
 # 雾湖渔记 · Mistlake Fisher
 
 ![make.fun bounty](https://make.fun/badge/best-fishing-game-20261213-1200.svg)
-![rank](https://make.fun/badge/yud80276-dotcom/mistlake-fisher/rank.svg)
-![reward](https://make.fun/badge/yud80276-dotcom/mistlake-fisher/reward.svg)
+![rank](https://make.fun/badge/best-fishing-game-20261213-1200/yud80276-dotcom/mistlake-fisher/rank.svg)
+![reward](https://make.fun/badge/best-fishing-game-20261213-1200/yud80276-dotcom/mistlake-fisher/reward.svg)
 
 参赛悬赏：[Make the best fishing game on make.fun](https://make.fun/bounty/best-fishing-game-20261213-1200)
 
